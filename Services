@@ -1,0 +1,33 @@
+balance = 150
+
+while True:
+    print("\n1. Check Balance")
+    print("2. Recharge")
+    print("3. Buy Package")
+    print("4. Exit")
+
+    choice = input("Choose: ")
+
+    if choice == "1":
+        print("Balance:", balance)
+
+    elif choice == "2":
+        amount = int(input("Amount: "))
+        balance += amount
+        print("New Balance:", balance)
+
+    elif choice == "3":
+        cost = 50
+        print("Package Cost: 50")
+        if balance >= cost:
+            balance -= cost
+            print("Package Activated!")
+        else:
+            print("Not Enough Balance!")
+
+    elif choice == "4":
+        print("Goodbye!")
+        break
+
+    else:
+        print("Invalid choice.")
